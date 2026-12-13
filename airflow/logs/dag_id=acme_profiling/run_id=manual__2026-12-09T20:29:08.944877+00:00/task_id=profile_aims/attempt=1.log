@@ -1,0 +1,50 @@
+{"timestamp":"2026-12-09T20:29:10.946222Z","level":"info","event":"2026-12-09T20:29:10.945933Z [info     ] ::group::Pre Execute           [task] loc=task_runner.py:2412","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:11.167916Z","level":"info","event":"DAG bundles loaded: dags-folder","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":304}
+{"timestamp":"2026-12-09T20:29:11.168398Z","level":"info","event":"Filling up the DagBag from /Users/hanadubovska/acme-etl/dags/acme_profiling_dag.py","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
+{"timestamp":"2026-12-09T20:29:11.191035Z","level":"info","event":"Worker startup parse complete","bundle_name":"dags-folder","bundle_version":null,"dag_file":"acme_profiling_dag.py","dag_id":"acme_profiling","bundle_prepare_ms":1,"dag_file_parse_ms":22,"ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","task_id":"profile_aims","try_number":1,"logger":"task","filename":"task_runner.py","lineno":1073}
+{"timestamp":"2026-12-09T20:29:11.211339Z","level":"info","event":"::endgroup::","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"task","filename":"task_runner.py","lineno":2232}
+{"timestamp":"2026-12-09T20:29:17.826560Z","level":"info","event":"===== AIMS =====","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.827651Z","level":"info","event":"Flights scheduledDeparture range:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.827825Z","level":"info","event":"    2010-01-01 02:39:53 | 2017-01-07 00:36:25","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.828936Z","level":"info","event":"Flights per year:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.829126Z","level":"info","event":"    2010 | 6877","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.829307Z","level":"info","event":"    2011 | 6745","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.829488Z","level":"info","event":"    2012 | 6763","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.829667Z","level":"info","event":"    2013 | 6777","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.829845Z","level":"info","event":"    2014 | 6759","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.830023Z","level":"info","event":"    2015 | 6680","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.830201Z","level":"info","event":"    2016 | 6806","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.830389Z","level":"info","event":"    2017 | 107","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.830632Z","level":"info","event":"Flights by cancelled:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.830876Z","level":"info","event":"    False | 23770","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.831193Z","level":"info","event":"    True | 23744","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.831535Z","level":"info","event":"Delay code by cancelled: cancelled | null | empty | rows:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.831800Z","level":"info","event":"    False | False | False | 17568","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.832050Z","level":"info","event":"    False | True | None | 6202","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.832298Z","level":"info","event":"    True | False | True | 23744","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.832522Z","level":"info","event":"BR11 duplicate flightID (extra rows): 0","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.832788Z","level":"info","event":"BR12 flightID length <> 26: 0","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.832966Z","level":"info","event":"BR12 registration in flightID <> aircraftRegistration: 0","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.833151Z","level":"info","event":"BR12 date in flightID (DDMMYY) <> scheduledDeparture date: 3146","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.833329Z","level":"info","event":"BR13 flights scheduledArrival <= scheduledDeparture, by cancelled:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.833498Z","level":"info","event":"    False | 473","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.833670Z","level":"info","event":"    True | 466","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.833843Z","level":"info","event":"BR13 maintenance scheduledArrival <= scheduledDeparture: 25","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.834016Z","level":"info","event":"BR14 actual flight longer than 24h: 0","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.834185Z","level":"info","event":"BR16 overlapping scheduled slots of same aircraft, by kind:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.834355Z","level":"info","event":"    Flight | 23762","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.834527Z","level":"info","event":"    Maintenance | 48449","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.834698Z","level":"info","event":"BR17 airports differ from flightID: 0","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.834866Z","level":"info","event":"BR18 actualArrival <= actualDeparture: 876","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.835041Z","level":"info","event":"Operated flight duration hours: min | avg | max:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.835252Z","level":"info","event":"    0.000087151944444444444444 | 2.065935834014686041012686 | 4.7431930633333333","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.835502Z","level":"info","event":"Departure delay (min) of flights with a delay code: min | avg | max:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.835684Z","level":"info","event":"    0.00566896666666666667 | 25.14729931850903157293 | 49.9962875833333333","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.835857Z","level":"info","event":"Maintenance slot hours by programmed: programmed | min | avg | max:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.836029Z","level":"info","event":"    False | -87470.966666666667 | 362.46302104035826905987 | 768.0666666666666667","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.836200Z","level":"info","event":"    True | -87447.000000000000 | 361.97928910715723374407 | 768.0166666666666667","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.836378Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:29:17.826703Z","level":"info","event":"Done. Returned value was: /Users/hanadubovska/acme-etl/staging_area/profiling/profile_AIMS.txt","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-12-09T20:29:17.827281Z","level":"info","event":"::group::Post Execute","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"task","filename":"task_runner.py","lineno":1580}
+{"timestamp":"2026-12-09T20:29:17.828208Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('01a25c7e-e1df-701e-be95-9fba11165dc8'), task_id='profile_aims', dag_id='acme_profiling', run_id='manual__2026-12-09T20:29:08.944877+00:00', try_number=1, dag_version_id=UUID('01a25c7e-6ac2-7a5c-9cf5-91ab14fad829'), map_index=-1, hostname='hanas-macbook-pro.local', context_carrier={'traceparent': '00-715f66c15d89c06c984b5a944f1bf310-2605f2caf80820c6-00'}, queue='default', task=<Task(_PythonDecoratedOperator): profile_aims>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=0, start_date=datetime.datetime(2026, 12, 9, 20, 29, 10, 84709, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, sentry_integration='')","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"task","filename":"task_runner.py","lineno":2280}
+{"timestamp":"2026-12-09T20:29:17.874499Z","level":"info","event":"::endgroup::","ti_id":"01a25c7e-e1df-701e-be95-9fba11165dc8","map_index":-1,"run_id":"manual__2026-12-09T20:29:08.944877+00:00","dag_id":"acme_profiling","task_id":"profile_aims","try_number":1,"logger":"task","filename":"task_runner.py","lineno":2379}

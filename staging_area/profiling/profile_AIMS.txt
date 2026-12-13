@@ -1,0 +1,40 @@
+===== AIMS =====
+Flights scheduledDeparture range: 
+    2010-01-01 02:39:53 | 2017-01-07 00:36:25
+Flights per year: 
+    2010 | 6877
+    2011 | 6745
+    2012 | 6763
+    2013 | 6777
+    2014 | 6759
+    2015 | 6680
+    2016 | 6806
+    2017 | 107
+Flights by cancelled: 
+    False | 23770
+    True | 23744
+Delay code by cancelled: cancelled | null | empty | rows: 
+    False | False | False | 17568
+    False | True | None | 6202
+    True | False | True | 23744
+BR11 duplicate flightID (extra rows): 0
+BR12 flightID length <> 26: 0
+BR12 registration in flightID <> aircraftRegistration: 0
+BR12 date in flightID (DDMMYY) <> scheduledDeparture date: 3146
+BR13 flights scheduledArrival <= scheduledDeparture, by cancelled: 
+    False | 473
+    True | 466
+BR13 maintenance scheduledArrival <= scheduledDeparture: 25
+BR14 actual flight longer than 24h: 0
+BR16 overlapping scheduled slots of same aircraft, by kind: 
+    Flight | 23762
+    Maintenance | 48449
+BR17 airports differ from flightID: 0
+BR18 actualArrival <= actualDeparture: 876
+Operated flight duration hours: min | avg | max: 
+    0.000087151944444444444444 | 2.065935834014686041012686 | 4.7431930633333333
+Departure delay (min) of flights with a delay code: min | avg | max: 
+    0.00566896666666666667 | 25.14729931850903157293 | 49.9962875833333333
+Maintenance slot hours by programmed: programmed | min | avg | max: 
+    False | -87470.966666666667 | 362.46302104035826905987 | 768.0666666666666667
+    True | -87447.000000000000 | 361.97928910715723374407 | 768.0166666666666667

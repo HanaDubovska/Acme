@@ -1,0 +1,65 @@
+===== AMOS =====
+MaintenanceEvents startTime range (incl. OI): 
+    2000-01-12 20:01:45 | 2023-12-30 05:02:28
+Kinds in ONLY maintenanceevents: 
+    AircraftOnGround | 19938
+    Delay | 19905
+    Maintenance | 20299
+    Revision | 19838
+    Safety | 20020
+Kinds in operationinterruption: 
+    AircraftOnGround | 9947
+    Delay | 9981
+    Maintenance | 10067
+    Revision | 9914
+    Safety | 10091
+BR1 duplicate workPackageID (extra rows): 5630
+BR2 duplicate workOrderID across forecast+TLB (extra rows): 30119
+BR2 duplicate workOrderID within TLB only (extra rows): 70
+BR2 TLB orders whose ID is also a forecast order: 27154
+BR3 duplicate maintenanceID: within ONLY ME | within OI | shared ME-OI: 
+    0 | 0 | 10238
+BR4 duplicate attachment file (extra rows): 0
+BR4 attachments pointing to a missing event: 0
+BR5 class | rows | distinct ids | min id | max id: 
+    MAREP | 22193 | 4229 | 0 | 9999
+    PIREP | 27761 | 5709 | 1 | 9997
+BR5 ids used as both PIREP and MAREP: 0
+BR6 MEL | rows | min(due-reporting) | max(due-reporting) | rows not matching 3/10/30/120: 
+    A | 12540 | 1 | 1879 | 11698
+    B | 12549 | 1 | 1879 | 12490
+    C | 12504 | 1 | 1879 | 12504
+    D | 12361 | 1 | 1879 | 12360
+TLB reportingDate by year: 
+    2010 | 3570
+    2011 | 7177
+    2012 | 3137
+    2013 | 6337
+    2014 | 8237
+    2015 | 12191
+    2016 | 9302
+    2107 | 3
+BR7 null/empty airport by kind: 
+    Maintenance | 2006
+BR8 OI departure <> date in flightID (DDMMYY): 150
+OI departure by year (top 12): 
+    2010 | 6877
+    2016 | 6806
+    2013 | 6777
+    2012 | 6763
+    2014 | 6759
+    2011 | 6745
+    2015 | 6680
+    2017 | 107
+    1952 | 38
+    1939 | 35
+    1955 | 34
+    2084 | 34
+OI with flight number 1234: 2494
+BR10 kind | rows | min | avg | max: 
+    AircraftOnGround | 29885 | 10:48:18.897336 | 10:48:18.897336 | 10:48:18.897336
+    Delay | 29886 | 0:28:11.503409 | 0:28:11.503409 | 0:28:11.503409
+    Maintenance | 30366 | 0:00:00 | 17:56:58.203912 | 1 day, 0:00:00
+    Revision | 29752 | -32 days, 5:21:00 | 10 days, 14:33:07.405216 | 31 days, 23:58:00
+    Safety | 30111 | 0:05:00 | 44 days, 16:21:11.383880 | 89 days, 23:49:00
+BR10 negative or zero durations: 5044

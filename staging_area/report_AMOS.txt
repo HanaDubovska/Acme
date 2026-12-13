@@ -1,0 +1,16 @@
+===== AMOS =====
+Connected as: ('AMOS', 'hana.dubovska')
+public.attachments  rows=50000
+    file:uuid, event:integer
+public.forecastedorders  rows=49961
+    workorderid:integer, aircraftregistration:character, executiondate:date, executionplace:character, workpackage:integer, kind:USER-DEFINED, deadline:date, planned:date, frequency:smallint, frequencyunits:USER-DEFINED, forecastedmanhours:smallint
+public.maintenanceevents  rows=100000
+    maintenanceid:integer, aircraftregistration:character, airport:character, subsystem:character, starttime:timestamp without time zone, duration:interval, kind:USER-DEFINED
+public.operationinterruption  rows=50000
+    maintenanceid:integer, aircraftregistration:character, airport:character, subsystem:character, starttime:timestamp without time zone, duration:interval, kind:USER-DEFINED, flightid:character, departure:date, delaycode:character
+public.technicallogbookorders  rows=49954
+    workorderid:integer, aircraftregistration:character, executiondate:date, executionplace:character, workpackage:integer, kind:USER-DEFINED, reporteurclass:USER-DEFINED, reporteurid:smallint, due:date, deferred:boolean, mel:USER-DEFINED, reportingdate:date
+public.workorders  rows=0
+    workorderid:integer, aircraftregistration:character, executiondate:date, executionplace:character, workpackage:integer, kind:USER-DEFINED
+public.workpackages  rows=100000
+    workpackageid:integer, executiondate:date, executionplace:character

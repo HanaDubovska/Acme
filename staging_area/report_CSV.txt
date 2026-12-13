@@ -1,0 +1,5 @@
+===== CSV =====
+aircraft-manufaturerinfo-lookup.csv: 20 rows, columns=['aircraft_reg_code', 'manufacturer_serial_number', 'aircraft_model', 'manufacturer']
+maintenance-personnel-airport-lookup.csv: 4229 rows, columns=['reporteurid', 'airport']
+aircraft_boeing_master.csv: 13 rows, columns=['manufacturer_serial_number', 'aircraft_model']
+aircraft_airbus_master.csv: 7 rows, columns=['manufacturer_serial_number', 'aircraft_model']

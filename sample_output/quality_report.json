@@ -1,0 +1,318 @@
+{
+  "period": {
+    "start": "2010-01-01",
+    "end": "2017-01-07"
+  },
+  "sources": [
+    {
+      "source": "aircraft_lookup",
+      "input_rows": 20,
+      "rules": [
+        {
+          "rule": "INCOMPLETE",
+          "reason": "missing aircraft registration",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "DUPLICATE",
+          "reason": "identical row repeated",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "MASTER",
+          "reason": "model missing or different from manufacturer master file",
+          "action": "corrected",
+          "rows": 0
+        },
+        {
+          "rule": "MASTER",
+          "reason": "manufacturer missing or different from manufacturer master file",
+          "action": "corrected",
+          "rows": 0
+        },
+        {
+          "rule": "MASTER",
+          "reason": "aircraft not found in any master file",
+          "action": "flagged",
+          "rows": 0
+        },
+        {
+          "rule": "INCOMPLETE",
+          "reason": "model or manufacturer still unknown",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "DUPLICATE",
+          "reason": "same registration with different data (kept the master-confirmed one)",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "CONSISTENCY",
+          "reason": "same model name assigned to several manufacturers",
+          "action": "rejected",
+          "rows": 0
+        }
+      ],
+      "output_rows": 20
+    },
+    {
+      "source": "personnel_lookup",
+      "input_rows": 4229,
+      "rules": [
+        {
+          "rule": "INCOMPLETE",
+          "reason": "missing or non-numeric reporter id",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "DOMAIN",
+          "reason": "airport is not a 3-letter IATA code",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "DUPLICATE",
+          "reason": "reporter id listed more than once",
+          "action": "rejected",
+          "rows": 0
+        }
+      ],
+      "output_rows": 4229
+    },
+    {
+      "source": "aims_flights",
+      "input_rows": 47514,
+      "rules": [
+        {
+          "rule": "INCOMPLETE",
+          "reason": "missing flightID, aircraft, scheduled departure or cancelled flag",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR11",
+          "reason": "duplicate flightID",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "FK",
+          "reason": "aircraft not in the manufacturer lookup",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "INCOMPLETE",
+          "reason": "operated flight without actual departure/arrival",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR18",
+          "reason": "actualArrival not after actualDeparture",
+          "action": "rejected",
+          "rows": 876
+        },
+        {
+          "rule": "BR14",
+          "reason": "flight longer than 24 hours",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR16",
+          "reason": "overlaps a previous flight of the same aircraft",
+          "action": "rejected",
+          "rows": 848
+        },
+        {
+          "rule": "BR12",
+          "reason": "date in flightID differs from scheduledDeparture (BR15 uses scheduledDeparture)",
+          "action": "flagged",
+          "rows": 3038
+        },
+        {
+          "rule": "BR13",
+          "reason": "scheduledArrival not after scheduledDeparture",
+          "action": "flagged",
+          "rows": 898
+        },
+        {
+          "rule": "BR17",
+          "reason": "airports differ from flightID (possibly diverted)",
+          "action": "flagged",
+          "rows": 0
+        }
+      ],
+      "output_rows": 45790
+    },
+    {
+      "source": "amos_maintenance_events",
+      "input_rows": 100000,
+      "rules": [
+        {
+          "rule": "INCOMPLETE",
+          "reason": "missing id, aircraft, start time, duration or kind",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR3",
+          "reason": "duplicate maintenanceID",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "FK",
+          "reason": "aircraft not in the manufacturer lookup",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR10",
+          "reason": "duration not valid for the kind of maintenance",
+          "action": "rejected",
+          "rows": 6018
+        },
+        {
+          "rule": "SCOPE",
+          "reason": "Delay/Safety are operation interruptions, not out-of-service time",
+          "action": "out_of_scope",
+          "rows": 39925
+        },
+        {
+          "rule": "PERIOD",
+          "reason": "event entirely outside the analysed period",
+          "action": "out_of_scope",
+          "rows": 2086
+        },
+        {
+          "rule": "BR7",
+          "reason": "maintenance event without airport (airport is not used by the DW)",
+          "action": "flagged",
+          "rows": 663
+        }
+      ],
+      "output_rows": 51971
+    },
+    {
+      "source": "amos_operation_interruptions",
+      "input_rows": 50000,
+      "rules": [
+        {
+          "rule": "INCOMPLETE",
+          "reason": "missing flightID or maintenanceID",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR3",
+          "reason": "duplicate maintenanceID",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR3",
+          "reason": "maintenanceID also used by a MaintenanceEvent",
+          "action": "rejected",
+          "rows": 10238
+        },
+        {
+          "rule": "DOMAIN",
+          "reason": "kind is not an operation interruption (Delay/Safety)",
+          "action": "rejected",
+          "rows": 23812
+        },
+        {
+          "rule": "BR8",
+          "reason": "departure differs from the date in flightID",
+          "action": "rejected",
+          "rows": 41
+        },
+        {
+          "rule": "BR9",
+          "reason": "flight does not exist in AIMS",
+          "action": "rejected",
+          "rows": 1394
+        },
+        {
+          "rule": "BR9",
+          "reason": "flight is not delayed in AIMS",
+          "action": "rejected",
+          "rows": 9101
+        },
+        {
+          "rule": "BR9",
+          "reason": "IATA delay code differs from AIMS",
+          "action": "rejected",
+          "rows": 0
+        }
+      ],
+      "output_rows": 5414
+    },
+    {
+      "source": "amos_logbook",
+      "input_rows": 49954,
+      "rules": [
+        {
+          "rule": "INCOMPLETE",
+          "reason": "missing id, aircraft, reporter or reporting date",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "BR2",
+          "reason": "duplicate workOrderID in the logbook (kept the earliest report)",
+          "action": "rejected",
+          "rows": 70
+        },
+        {
+          "rule": "BR5",
+          "reason": "unknown reporter class",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "FK",
+          "reason": "aircraft not in the manufacturer lookup",
+          "action": "rejected",
+          "rows": 0
+        },
+        {
+          "rule": "PERIOD",
+          "reason": "reporting date outside the analysed period",
+          "action": "out_of_scope",
+          "rows": 3
+        },
+        {
+          "rule": "BR2",
+          "reason": "workOrderID also used by a ForecastedOrder (ID clash in AMOS, entry kept)",
+          "action": "flagged",
+          "rows": 27125
+        },
+        {
+          "rule": "BR6",
+          "reason": "due date does not match the MEL category (not used by the DW)",
+          "action": "flagged",
+          "rows": 48981
+        },
+        {
+          "rule": "LOOKUP",
+          "reason": "MAREP reporter not in personnel lookup (airport set to UNK)",
+          "action": "flagged",
+          "rows": 0
+        }
+      ],
+      "output_rows": 49881
+    }
+  ],
+  "checks": {
+    "aircraft_days": 51280,
+    "aircraft_days_with_flights_but_fully_out_of_service": 17961
+  }
+}

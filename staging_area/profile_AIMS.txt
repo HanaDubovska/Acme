@@ -1,0 +1,42 @@
+===== AIMS =====
+Flights scheduledDeparture range: 
+    2010-01-01 02:39:53 | 2017-01-07 00:36:25
+Flights by cancelled: 
+    False | 23770
+    True | 23744
+Maintenance slots by programmed: 
+    False | 25158
+    True | 24842
+Distinct aircraft in flights: 20
+BR11 duplicate flightID (extra rows): 0
+BR11 fully identical flight rows (extra rows): 0
+BR12 sample flightIDs: 
+    230716-NYO-VAA-3747-XY-IOO | 2016-07-23 10:52:11
+    180814-MAD-LED-4774-XY-IOO | 2014-08-18 20:13:06
+    200814-ODS-PRN-4616-XY-YAZ | 2014-08-20 02:26:32
+BR12 flightID length <> 26: 0
+BR12 registration in flightID <> aircraftRegistration: 0
+BR12 date in flightID <> scheduledDeparture date: 46040
+BR13 flights scheduledArrival <= scheduledDeparture: 939
+BR13 maintenance scheduledArrival <= scheduledDeparture: 25
+BR14 actual flight longer than 24h: 0
+BR14 scheduled flight longer than 24h: 0
+BR16 overlapping slots of same aircraft (by slot kind): ERROR: syntax error at or near "GROUP"
+BR17 airports differ from flightID: 0
+BR18 actualArrival <= actualDeparture: 876
+Not cancelled but missing actual times: 0
+Cancelled but has actual times: 0
+Negative passengers or crew: 0
+Delay codes (top 10): 
+       | 23744
+    None | 6202
+    62 | 254
+    02 | 245
+    93 | 241
+    65 | 236
+    89 | 235
+    85 | 234
+    99 | 233
+    04 | 230
+Delayed flights: total | departure delay in [15min, 6h): 
+    41312 | 12399

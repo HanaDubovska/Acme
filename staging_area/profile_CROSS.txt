@@ -1,0 +1,18 @@
+===== CROSS-SOURCE =====
+BR9 OI rows: 50000
+BR9 OI flight not found in AIMS: 5527
+BR9 found but AIMS delayCode is null: 28027
+BR9 found but delay codes differ: 0
+BR9 found but flight is cancelled: 22218
+BR9 OI not found, by kind: [('AircraftOnGround', 1078), ('Delay', 1123), ('Maintenance', 1097), ('Revision', 1111), ('Safety', 1118)]
+BR9 sample OI flightIDs not found: ['260970-NYO-EDI-1234-XY-OZH', '210866-BSL-CRL-1234-XY-IWX', '030266-LGG-RHO-1234-XY-OFW']
+Lookup: 20 rows, 20 distinct registrations
+AIMS flights: 20 aircraft, not in lookup: []
+AIMS maintenance: 20 aircraft, not in lookup: []
+AMOS maintenanceevents: 20 aircraft, not in lookup: []
+AMOS logbook orders: 15 aircraft, not in lookup: []
+Lookup rows with no master record: 0
+Lookup rows whose model/manufacturer differ from master: 0
+Personnel lookup: 4229 rows, non-numeric ids: 0, duplicate ids: 0
+MAREP reporters: 4229, not in personnel lookup: 0 (affecting 0 logbook rows)
+PIREP reporter ids that also appear in personnel lookup: 0 of 5709

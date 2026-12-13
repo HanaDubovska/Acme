@@ -1,0 +1,82 @@
+{"timestamp":"2026-12-09T20:05:10.782103Z","level":"info","event":"2026-12-09T20:05:10.781746Z [info     ] ::group::Pre Execute           [task] loc=task_runner.py:2412","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:10.985670Z","level":"info","event":"DAG bundles loaded: dags-folder","task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","dag_id":"acme_01c_profile_followup","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":304}
+{"timestamp":"2026-12-09T20:05:10.986116Z","level":"info","event":"Filling up the DagBag from /Users/hanadubovska/acme-etl/dags/acme_01c_profile_followup.py","task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","dag_id":"acme_01c_profile_followup","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":460}
+{"timestamp":"2026-12-09T20:05:11.003277Z","level":"info","event":"Worker startup parse complete","bundle_name":"dags-folder","bundle_version":null,"dag_file":"acme_01c_profile_followup.py","dag_id":"acme_01c_profile_followup","bundle_prepare_ms":0,"dag_file_parse_ms":17,"task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"task","filename":"task_runner.py","lineno":1073}
+{"timestamp":"2026-12-09T20:05:11.167398Z","level":"info","event":"::endgroup::","task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","dag_id":"acme_01c_profile_followup","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"task","filename":"task_runner.py","lineno":2232}
+{"timestamp":"2026-12-09T20:05:17.120800Z","level":"info","event":"===== AIMS (follow-up) =====","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.121930Z","level":"info","event":"BR12 date in flightID (DDMMYY) <> scheduledDeparture date: 3146","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.122096Z","level":"info","event":"BR16 overlapping slots of same aircraft, by kind:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.122306Z","level":"info","event":"    Flight | 23762","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.122541Z","level":"info","event":"    Maintenance | 48449","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.122678Z","level":"info","event":"BR16 slots with identical aircraft+start (extra rows): 2","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.122797Z","level":"info","event":"BR13 flights with arrival <= departure, by cancelled:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.122916Z","level":"info","event":"    False | 473","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123035Z","level":"info","event":"    True | 466","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123153Z","level":"info","event":"BR18 reversed flights: rows | also reversed in schedule | gap < 24h:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123288Z","level":"info","event":"    876 | 22 | 876","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123539Z","level":"info","event":"BR18 sample: schedDep | schedArr | actualDep | actualArr:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123664Z","level":"info","event":"    2016-10-03 11:03:48 | 2016-10-03 11:11:10.318817 | 2016-10-03 11:44:14.742150 | 2016-10-03 11:40:36.671972","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123782Z","level":"info","event":"    2012-06-17 17:52:59 | 2012-06-17 18:06:07.399948 | 2012-06-17 18:27:34.690412 | 2012-06-17 18:23:39.488174","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.123896Z","level":"info","event":"    2013-02-25 20:55:35 | 2013-02-25 20:59:55.829424 | 2013-02-25 21:33:54.667337 | 2013-02-25 21:22:56.963898","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124011Z","level":"info","event":"Normal flight duration hours: min | avg | max:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124220Z","level":"info","event":"    0.000087151944444444444444 | 2.065935834014686041012686 | 4.7431930633333333","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124333Z","level":"info","event":"Delay code by cancelled: cancelled | null | empty | rows:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124444Z","level":"info","event":"    False | False | False | 17568","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124557Z","level":"info","event":"    False | True | None | 6202","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124668Z","level":"info","event":"    True | False | True | 23744","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124777Z","level":"info","event":"Departure delay (min) of flights with a real code: min | avg | max:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124887Z","level":"info","event":"    0.00566896666666666667 | 25.14729931850903157293 | 49.9962875833333333","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.124999Z","level":"info","event":"Maintenance slot hours by programmed: programmed | min | avg | max:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125108Z","level":"info","event":"    False | -87470.966666666667 | 362.46302104035826905987 | 768.0666666666666667","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125217Z","level":"info","event":"    True | -87447.000000000000 | 361.97928910715723374407 | 768.0166666666666667","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125326Z","level":"info","event":"Maintenance slots spanning more than one day: 49196","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125434Z","level":"info","event":"Maintenance slot start range:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125544Z","level":"info","event":"    2000-01-12 22:39:50 | 2023-12-30 05:02:28","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125669Z","level":"info","event":"Flights per year:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125781Z","level":"info","event":"    2010 | 6877","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.125953Z","level":"info","event":"    2011 | 6745","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.126124Z","level":"info","event":"    2012 | 6763","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.126294Z","level":"info","event":"    2013 | 6777","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.126462Z","level":"info","event":"    2014 | 6759","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.126631Z","level":"info","event":"    2015 | 6680","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.126800Z","level":"info","event":"    2016 | 6806","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.126968Z","level":"info","event":"    2017 | 107","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.127136Z","level":"info","event":"===== AMOS (follow-up) =====","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.127307Z","level":"info","event":"BR8 OI departure <> date in flightID (DDMMYY): 150","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.127475Z","level":"info","event":"OI departure by year (top 12):","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.127640Z","level":"info","event":"    2010 | 6877","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.128293Z","level":"info","event":"    2016 | 6806","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.128538Z","level":"info","event":"    2013 | 6777","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.128739Z","level":"info","event":"    2012 | 6763","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.128913Z","level":"info","event":"    2014 | 6759","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.129108Z","level":"info","event":"    2011 | 6745","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.129280Z","level":"info","event":"    2015 | 6680","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.129502Z","level":"info","event":"    2017 | 107","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.129677Z","level":"info","event":"    1952 | 38","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.129843Z","level":"info","event":"    1939 | 35","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.130012Z","level":"info","event":"    1955 | 34","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.130179Z","level":"info","event":"    2084 | 34","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.130349Z","level":"info","event":"OI with flight number 1234: 2494","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.130726Z","level":"info","event":"TLB duplicate workOrderID within TLB only (extra rows): 70","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.130904Z","level":"info","event":"TLB reportingDate by year:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.131072Z","level":"info","event":"    2010 | 3570","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.131239Z","level":"info","event":"    2011 | 7177","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.131411Z","level":"info","event":"    2012 | 3137","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.131581Z","level":"info","event":"    2013 | 6337","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.131749Z","level":"info","event":"    2014 | 8237","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.131923Z","level":"info","event":"    2015 | 12191","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.132127Z","level":"info","event":"    2016 | 9302","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.132296Z","level":"info","event":"    2107 | 3","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.132464Z","level":"info","event":"BR3 duplicate maintenanceID: within ONLY ME | within OI | shared ME-OI:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.132633Z","level":"info","event":"    0 | 0 | 10238","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.132801Z","level":"info","event":"BR1 fully identical work package rows (extra rows): 0","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.132969Z","level":"info","event":"ME starts within flight period 2010-2016 by kind:","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.133136Z","level":"info","event":"    AircraftOnGround | 19172","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.133301Z","level":"info","event":"    Delay | 19094","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.133468Z","level":"info","event":"    Maintenance | 19518","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.133635Z","level":"info","event":"    Revision | 19064","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.133800Z","level":"info","event":"    Safety | 19215","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.133937Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2026-12-09T20:05:17.121098Z","level":"info","event":"Done. Returned value was: None","task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","dag_id":"acme_01c_profile_followup","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":233}
+{"timestamp":"2026-12-09T20:05:17.121862Z","level":"info","event":"::group::Post Execute","task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","dag_id":"acme_01c_profile_followup","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"task","filename":"task_runner.py","lineno":1580}
+{"timestamp":"2026-12-09T20:05:17.153655Z","level":"info","event":"::endgroup::","task_id":"followup","ti_id":"01a25c68-e8c6-739f-bf16-8ada1454294a","dag_id":"acme_01c_profile_followup","map_index":-1,"run_id":"manual__2026-12-09T20:05:08.922481+00:00","try_number":1,"logger":"task","filename":"task_runner.py","lineno":2379}

@@ -1,0 +1,15 @@
+===== CROSS-SOURCE =====
+BR9 OI rows: 50000
+BR9 OI flight not found in AIMS: 5527
+BR9 found but not delayed in AIMS: 28027
+BR9 found but delay codes differ: 0
+BR9 found but flight is cancelled: 22218
+Lookup: 20 rows, 20 distinct registrations
+flights: 20 aircraft, not in lookup: []
+maintenance_events: 20 aircraft, not in lookup: []
+logbook: 15 aircraft, not in lookup: []
+Lookup rows with no master record: 0
+Lookup rows whose model/manufacturer differ from master: 0
+Personnel lookup: 4229 rows, non-numeric ids: 0, duplicate ids: 0
+MAREP reporters: 4229, not in personnel lookup: 0
+PIREP ids that also appear in personnel lookup: 0 of 5709

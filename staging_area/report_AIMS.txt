@@ -1,0 +1,8 @@
+===== AIMS =====
+Connected as: ('AIMS', 'hana.dubovska')
+public.flights  rows=47514
+    aircraftregistration:character, scheduleddeparture:timestamp without time zone, scheduledarrival:timestamp without time zone, kind:USER-DEFINED, flightid:character, departureairport:character, arrivalairport:character, actualdeparture:timestamp without time zone, actualarrival:timestamp without time zone, cancelled:boolean, delaycode:character, passengers:smallint, cabincrew:smallint, flightcrew:smallint
+public.maintenance  rows=50000
+    aircraftregistration:character, scheduleddeparture:timestamp without time zone, scheduledarrival:timestamp without time zone, kind:USER-DEFINED, programmed:boolean
+public.slots  rows=0
+    aircraftregistration:character, scheduleddeparture:timestamp without time zone, scheduledarrival:timestamp without time zone, kind:USER-DEFINED

@@ -1,0 +1,73 @@
+===== AIMS (follow-up) =====
+BR12 date in flightID (DDMMYY) <> scheduledDeparture date: 3146
+BR16 overlapping slots of same aircraft, by kind: 
+    Flight | 23762
+    Maintenance | 48449
+BR16 slots with identical aircraft+start (extra rows): 2
+BR13 flights with arrival <= departure, by cancelled: 
+    False | 473
+    True | 466
+BR18 reversed flights: rows | also reversed in schedule | gap < 24h: 
+    876 | 22 | 876
+BR18 sample: schedDep | schedArr | actualDep | actualArr: 
+    2016-10-03 11:03:48 | 2016-10-03 11:11:10.318817 | 2016-10-03 11:44:14.742150 | 2016-10-03 11:40:36.671972
+    2012-06-17 17:52:59 | 2012-06-17 18:06:07.399948 | 2012-06-17 18:27:34.690412 | 2012-06-17 18:23:39.488174
+    2013-02-25 20:55:35 | 2013-02-25 20:59:55.829424 | 2013-02-25 21:33:54.667337 | 2013-02-25 21:22:56.963898
+Normal flight duration hours: min | avg | max: 
+    0.000087151944444444444444 | 2.065935834014686041012686 | 4.7431930633333333
+Delay code by cancelled: cancelled | null | empty | rows: 
+    False | False | False | 17568
+    False | True | None | 6202
+    True | False | True | 23744
+Departure delay (min) of flights with a real code: min | avg | max: 
+    0.00566896666666666667 | 25.14729931850903157293 | 49.9962875833333333
+Maintenance slot hours by programmed: programmed | min | avg | max: 
+    False | -87470.966666666667 | 362.46302104035826905987 | 768.0666666666666667
+    True | -87447.000000000000 | 361.97928910715723374407 | 768.0166666666666667
+Maintenance slots spanning more than one day: 49196
+Maintenance slot start range: 
+    2000-01-12 22:39:50 | 2023-12-30 05:02:28
+Flights per year: 
+    2010 | 6877
+    2011 | 6745
+    2012 | 6763
+    2013 | 6777
+    2014 | 6759
+    2015 | 6680
+    2016 | 6806
+    2017 | 107
+===== AMOS (follow-up) =====
+BR8 OI departure <> date in flightID (DDMMYY): 150
+OI departure by year (top 12): 
+    2010 | 6877
+    2016 | 6806
+    2013 | 6777
+    2012 | 6763
+    2014 | 6759
+    2011 | 6745
+    2015 | 6680
+    2017 | 107
+    1952 | 38
+    1939 | 35
+    1955 | 34
+    2084 | 34
+OI with flight number 1234: 2494
+TLB duplicate workOrderID within TLB only (extra rows): 70
+TLB reportingDate by year: 
+    2010 | 3570
+    2011 | 7177
+    2012 | 3137
+    2013 | 6337
+    2014 | 8237
+    2015 | 12191
+    2016 | 9302
+    2107 | 3
+BR3 duplicate maintenanceID: within ONLY ME | within OI | shared ME-OI: 
+    0 | 0 | 10238
+BR1 fully identical work package rows (extra rows): 0
+ME starts within flight period 2010-2016 by kind: 
+    AircraftOnGround | 19172
+    Delay | 19094
+    Maintenance | 19518
+    Revision | 19064
+    Safety | 19215
